@@ -1,0 +1,11 @@
+thresholds:
+  inactive_days: 90
+  password_age_days: 180
+  stale_computer_days: 180
+
+privileged_groups:
+  - "Domain Admins"
+  - "Enterprise Admins"
+  - "Schema Admins"
+  - "Backup Operators"
+  - "Account Operators"
